@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+AG_WORKSPACE=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+if [ ! -x "$AG_WORKSPACE/target/release/ag" ]; then
+    printf '%s\n' 'Build ag first: cargo build --release --offline' >&2
+    exit 1
+fi
+export AG_DB="${AG_DB:-$AG_WORKSPACE/.local/index.sqlite}"
+exec "$AG_WORKSPACE/target/release/ag" "$@"

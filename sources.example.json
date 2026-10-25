@@ -1,0 +1,9 @@
+{
+  "roots": ["/home/you"],
+  "sources": [
+    { "format": "claude", "path": "/some/alternate/profile/projects" },
+    { "format": "codex", "path": "/some/alternate/profile/sessions" },
+    { "format": "devin_db", "path": "/some/project/devin-share/cli/sessions.db" },
+    { "format": "archive", "path": "/some/backup/home-backup.tar.zst" }
+  ]
+}
